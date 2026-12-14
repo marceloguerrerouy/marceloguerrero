@@ -266,67 +266,54 @@ document.addEventListener("DOMContentLoaded", function () {
         return;
     }
 
-    if (typeof emailjs === "undefined") {
-        formulario.addEventListener("submit", function (event) {
-            event.preventDefault();
-            alert("No se pudo cargar el envío. Podés contactarme por WhatsApp o correo.");
-        });
-        console.error("EmailJS no está cargado.");
-        return;
-    }
-
-    emailjs.init({
-        publicKey: "5f1M7I51Zw5bALWBc"
-    });
-
     formulario.addEventListener("submit", function (event) {
 
         event.preventDefault();
-                const ultimoEnvio = Number(localStorage.getItem("mggUltimoEnvio") || 0);
+
+        const ultimoEnvio = Number(localStorage.getItem("mggUltimoEnvio") || 0);
         if (Date.now() - ultimoEnvio < 300000) {
             alert("Ya enviaste una consulta hace un momento. Esperá unos minutos antes de enviar otra.");
             return;
         }
 
-        const botonEnviar =
-            formulario.querySelector('button[type="submit"]');
+        const botonEnviar = formulario.querySelector('button[type="submit"]');
 
         if (botonEnviar) {
             botonEnviar.disabled = true;
             botonEnviar.textContent = "Enviando...";
         }
 
-        emailjs.sendForm(
-            "service_8zsx485",
-            "template_rizo0z5",
-            formulario
-        )
-        .then(function () {
+        const datos = {
+            nombre: formulario.elements["name"].value,
+            email: formulario.elements["email"].value,
+            telefono: formulario.elements["phone"].value,
+            tipo: formulario.elements["interest"].value,
+            mensaje: formulario.elements["message"].value
+        };
 
-            alert("¡Mensaje enviado correctamente!");
-
-            formulario.reset();
-                        localStorage.setItem("mggUltimoEnvio", String(Date.now()));
-
+        fetch("https://inmobiliariamgg.marceloguerrero.com/api/consulta-seguros", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(datos)
         })
-        
-.catch(function (error) {
-    console.error("Error completo:", error);
-    alert("No se pudo enviar tu consulta. Por favor, escribinos por WhatsApp.");
-
-})
-
-
-
-
+        .then(function (respuesta) {
+            if (!respuesta.ok) {
+                throw new Error("Respuesta del servidor: " + respuesta.status);
+            }
+            alert("¡Mensaje enviado correctamente! Te respondo a la brevedad.");
+            formulario.reset();
+            localStorage.setItem("mggUltimoEnvio", String(Date.now()));
+        })
+        .catch(function (error) {
+            console.error("Error al enviar la consulta:", error);
+            alert("No se pudo enviar tu consulta. Por favor, escribinos por WhatsApp al 097 983 160.");
+        })
         .finally(function () {
-
             if (botonEnviar) {
                 botonEnviar.disabled = false;
                 botonEnviar.innerHTML =
-                                        '<i class="fas fa-paper-plane"><svg class="icono" aria-hidden="true"><use href="#i-avion"/></svg></i> Enviar mensaje';
+                    '<i class="fas fa-paper-plane"><svg class="icono" aria-hidden="true"><use href="#i-avion"/></svg></i> Enviar mensaje';
             }
-
         });
 
     });
