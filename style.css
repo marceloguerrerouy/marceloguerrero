@@ -2005,6 +2005,53 @@ section[id] { scroll-margin-top: 90px; }
     background: #C9A96E;
 }
 
+/* ================================================
+   DORADO SOLO EN DETALLES FINOS (como el logo)
+   ================================================ */
+
+/* Botón "Contáctame" del menú: borde dorado fino */
+.nav-cta {
+    background: transparent !important;
+    color: #ffffff !important;
+    border: 1px solid #C9A96E !important;
+}
+.nav-cta:hover { background: rgba(255,255,255,.08) !important; }
+
+/* Títulos grandes en blanco */
+.hero h1 .highlight {
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: #C9A96E;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 10px;
+}
+#servicios .section-title,
+#contacto .contact-title { color: #ffffff; }
+.about-content h3 {
+    -webkit-text-fill-color: #ffffff !important;
+    color: #ffffff !important;
+}
+.about-certificacion strong { color: #ffffff; }
+
+/* Botón "Enviar mensaje": blanco con borde dorado */
+#contactForm .btn-submit {
+    background: #ffffff;
+    color: #0A1F33;
+    border: 1px solid #C9A96E;
+}
+#contactForm .btn-submit:hover { background: #F8F7F4; }
+
+/* Íconos: solo contorno dorado, sin relleno */
+.rent-card-icon {
+    background: transparent;
+    border: 1px solid #C9A96E;
+    color: #C9A96E;
+}
+.contact-buttons-modern .contact-btn-email .contact-btn-icon {
+    background: transparent;
+    border: 1px solid #C9A96E;
+    color: #C9A96E;
+}
 
 
 
