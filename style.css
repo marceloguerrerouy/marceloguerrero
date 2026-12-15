@@ -1,7 +1,7 @@
 :root {
     
-    --color-principal: #7DD3FC;
-    --color-principal-oscuro: #36B8E6;
+    --color-principal: #D4BC8B;
+    --color-principal-oscuro: #B8975A;
     --navy: #0A1F33;
     --dark-navy: #061525;
     --gold: #C9A96E;
@@ -237,7 +237,7 @@ body {
 }
 
 .nav-cta {
-    background: #4CC9F0 !important;
+    background: #C9A96E !important;
     color: #0A1F33 !important;
     font-weight: 700 !important;
     padding: 0.7rem 1.5rem !important;
@@ -253,7 +253,7 @@ body {
 /* Animación del brillo (más rápida que el logo para que destaque) */
 
 .nav-cta:hover {
-    background: #36B8E6 !important;
+    background: #B8975A !important;
     transform: translateY(-3px);
     box-shadow: 0 10px 30px rgba(76, 201, 240, 0.5) !important;
 }
@@ -371,7 +371,7 @@ body {
 
 
 .hero h1 .highlight {
-    color: #7DD3FC;
+    color: #D4BC8B;
     font-weight: 800;
     background: none;
 
@@ -432,7 +432,7 @@ body {
     width:46px;
     height:46px;
 
-    background:#4CC9F0;
+    background:#C9A96E;
     color:#fff;
 
     border-radius:50%;
@@ -667,7 +667,7 @@ body {
     margin-bottom: 1rem;
 
     box-shadow:
-        0 0 15px rgba(76,201,240,.45),
+        0 0 15px rgba(201,169,110,.45),
         inset 0 0 10px rgba(255,255,255,.15);
 }
 
@@ -780,7 +780,7 @@ body {
 
 
 }
-.footer-social a:hover { background:  #7DD3FC; color: white; }
+.footer-social a:hover { background:  #D4BC8B; color: white; }
 
 
 /* ========== RESPONSIVE ========== */
@@ -937,7 +937,7 @@ body {
     margin: 0 auto;
     padding: 18px 35px;
     background: #1a252f;
-    border: 2px solid rgba(125, 211, 252, 0.2);
+    border: 2px solid rgba(212, 188, 139, 0.2);
     border-radius: 25px;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
     position: relative;
@@ -1179,7 +1179,7 @@ margin: 0 auto;
     left: 0;
     width: 100%;
     height: 5px;
-    background: linear-gradient(90deg, #4CC9F0, #7DD3FC, #C9A96E, #7DD3FC, #4CC9F0);
+    background: linear-gradient(90deg, #C9A96E, #D4BC8B, #C9A96E, #D4BC8B, #C9A96E);
     border-radius: 25px 25px 0 0;
 }
 
@@ -1193,7 +1193,7 @@ margin: 0 auto;
         180deg,
         #ffffff 0%,
         #dff6ff 45%,
-        #7DD3FC 100%
+        #D4BC8B 100%
     );
 
 
@@ -1202,16 +1202,16 @@ margin: 0 auto;
     -webkit-text-fill-color: transparent;
 
     text-shadow:
-        0 0 8px rgba(125,211,252,.60),
-        0 0 18px rgba(125,211,252,.45),
-        0 0 30px rgba(76,201,240,.30);
+        0 0 8px rgba(212, 188,139,.60),
+        0 0 18px rgba(212, 188,139,.45),
+        0 0 30px rgba(201,169,110,.30);
 
     margin-bottom: 8px;
 }
 
 
 .about-highlight {
-    color: #7DD3FC;
+    color: #D4BC8B;
     font-weight: 600;
     font-size: 1rem;
     margin-bottom: 12px;
@@ -1243,7 +1243,7 @@ margin: 0 auto;
 }
 
 .about-features li i {
-    color: #4CC9F0 !important;
+    color: #C9A96E !important;
     font-size: 1.1rem;
 }
 
@@ -1290,7 +1290,7 @@ margin: 0 auto;
 }
 
 .modal-close:hover {
-    color: #7DD3FC;
+    color: #D4BC8B;
 }
 
 .modal-img {
@@ -1552,8 +1552,8 @@ body {
     margin-bottom: .6rem;
 
     text-shadow:
-        0 0 8px rgba(125,211,252,.35),
-        0 0 18px rgba(125,211,252,.20);
+        0 0 8px rgba(212, 188,139,.35),
+        0 0 18px rgba(212, 188,139,.20);
 }
 
 
@@ -1705,9 +1705,9 @@ body {
     margin: 14px 0 18px;
     padding: 14px 18px;
 
-    background: rgba(125,211,252,.08);
+    background: rgba(212, 188,139,.08);
 
-    border-left: 4px solid #7DD3FC;
+    border-left: 4px solid #D4BC8B;
     border-radius: 12px;
 
     box-shadow: 0 8px 20px rgba(0,0,0,.12);
@@ -1716,7 +1716,7 @@ body {
 .about-certificacion strong{
     display:block;
 
-    color:#7DD3FC;
+    color:#D4BC8B;
 
     font-size:1.05rem;
 
@@ -1743,7 +1743,7 @@ body {
     letter-spacing: -0.5px;
 
     text-shadow:
-        0 0 8px rgba(125, 211, 252, 0.45),
+        0 0 8px rgba(212, 188, 139, 0.45),
         0 0 18px rgba(76, 201, 240, 0.25);
 
     animation: nombreBrillo 3s ease-in-out infinite;
@@ -1754,15 +1754,15 @@ body {
     100% {
         color: #ffffff;
         text-shadow:
-            0 0 6px rgba(125, 211, 252, 0.35),
+            0 0 6px rgba(212, 188, 139, 0.35),
             0 0 14px rgba(76, 201, 240, 0.20);
         transform: scale(1);
     }
 
     50% {
-        color: #7DD3FC;
+        color: #D4BC8B;
         text-shadow:
-            0 0 10px rgba(125, 211, 252, 0.75),
+            0 0 10px rgba(212, 188, 139, 0.75),
             0 0 24px rgba(76, 201, 240, 0.45);
         transform: scale(1.02);
     }
@@ -1926,7 +1926,7 @@ section[id] { scroll-margin-top: 90px; }
 }
 
 .contact-buttons-modern .contact-btn:focus-visible {
-    outline: 3px solid #4cc9f0;
+    outline: 3px solid #C9A96E;
     outline-offset: 3px;
 }
 
@@ -1955,9 +1955,24 @@ section[id] { scroll-margin-top: 90px; }
     height: auto;
     margin: 0 auto 1.5rem;
     border-radius: 16px;
-    border: 2px solid rgba(125, 211, 252, 0.35);
+    border: 2px solid rgba(212, 188, 139, 0.35);
 }
 
+
+
+/* ===== Sin brillo neón, todo en dorado ===== */
+.hero h1 .highlight,
+.contact-title {
+    text-shadow: none !important;
+}
+
+.about-content h3 {
+    background: none !important;
+    -webkit-text-fill-color: #D4BC8B !important;
+    color: #D4BC8B !important;
+    text-shadow: none !important;
+    animation: none !important;
+}
 
 
 
