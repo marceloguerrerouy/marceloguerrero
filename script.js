@@ -300,6 +300,10 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!respuesta.ok) {
                 throw new Error("Respuesta del servidor: " + respuesta.status);
             }
+                        if (typeof gtag === "function") {
+                gtag("event", "consulta_formulario", { tipo_seguro: datos.tipo });
+            }
+            
             alert("¡Mensaje enviado correctamente! Te respondo a la brevedad.");
             formulario.reset();
             localStorage.setItem("mggUltimoEnvio", String(Date.now()));
