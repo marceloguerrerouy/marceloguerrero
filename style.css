@@ -2077,9 +2077,11 @@ section[id] { scroll-margin-top: 90px; }
 }
 
 .contact-buttons-modern .contact-btn {
-  width: 100%;
+  width: 100% !important;
+  max-width: none !important;
   box-sizing: border-box;
 }
+
 
 
 
