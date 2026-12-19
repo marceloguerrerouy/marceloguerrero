@@ -2076,6 +2076,12 @@ section[id] { scroll-margin-top: 90px; }
   text-underline-offset: 5px;
 }
 
+.contact-buttons-modern .contact-btn {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
 
 
 
